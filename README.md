@@ -64,11 +64,11 @@ The system is modeled as a discrete-time simulation using **SimPy**.
 ### System Architecture
 ```mermaid
 graph LR
-    G[Traffic Generator] -->|Request(t)| RL[Rate Limiter]
+    G[Traffic Generator] -->|"Request(t)"| RL[Rate Limiter]
     RL -->|Allow| S[Server/Consumer]
     RL -->|Drop| D[Dropped Requests]
     RL -.->|Log Decision| M[Metrics Collector]
-    style RL fill:#f9f,stroke:#333,stroke-width:2px
+    style RL stroke:#333,stroke-width:2px
 ```
 
 ## 3. Tutorial: How to Test
